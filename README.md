@@ -1,2 +1,8 @@
-# CaptureTheFlag-CyberFun
-My capture the flag (CTF) journey
+# Capture The Flag — Cyber Fun
+ 
+My writeups and notes from CTF-style exercises and wargames, as part of my ongoing cybersecurity learning and portfolio.
+ 
+## Completed CTFs
+ 
+- **[OverTheWire: Bandit](./bandit/README.md)** — a Linux command-line and security fundamentals wargame, levels 0 through 33.
+ 
