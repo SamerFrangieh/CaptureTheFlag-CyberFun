@@ -1,15 +1,16 @@
-# Capture The Flag — Cyber Fun
+<img src="assets/banner.svg" width="100%" alt="Capture the Flag. What I learned, without the spoilers.">
 
-My writeups and notes from CTF-style exercises and wargames, as part of my ongoing cybersecurity learning and portfolio.
+What I've learned from security wargames, with no passwords or solutions.
 
-## Completed CTFs
+| Wargame | Focus |
+|:--|:--|
+| [OverTheWire: Bandit](bandit/README.md) | Linux, SSH and networking. Complete, levels 0 to 33 |
+| OverTheWire: Natas | Web application security |
+| PortSwigger Web Security Academy | Web security labs |
 
-- **[OverTheWire: Bandit](./bandit/README.md)** — a Linux command-line and security fundamentals wargame, levels 0 through 33.
-  - **Technologies/skills learned:** Linux fundamentals, Git (branches, remotes, tags, blobs), Bash scripting, SSH, networking tools (`nc`, `openssl s_client`, `nmap`), Unix permissions and setuid binaries, cron jobs, restricted shell escapes, vi/pagers.
+## What Bandit covered
 
-## In Progress
-
-- **OverTheWire: Natas** — web application security wargame.
-- **PortSwigger Web Security Academy** — web security labs.
-
-Working on these alongside an AppSec/DevOps project.
+- **Linux:** permissions, setuid binaries, cron jobs, restricted shell escapes
+- **Networking:** SSH, `nc`, `openssl s_client`, `nmap`
+- **Git:** commit history, branches, remotes, tags and raw objects
+- **Scripting:** Bash loops, pipes and text processing
